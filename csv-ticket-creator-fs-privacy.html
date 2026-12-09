@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy: CSV Ticket Creator for Freshservice</title>
+<meta name="description" content="Privacy policy for CSV Ticket Creator for Freshservice: what data the app processes and how.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="assets/csv-ticket-creator-fs.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site">
+<div class="wrap">
+<a class="brand" href="csv-ticket-creator-fs-support.html"><img src="assets/csv-ticket-creator-fs.svg" alt="" width="32" height="32">CSV Ticket Creator for Freshservice</a>
+<nav aria-label="Main">
+<ul>
+<li><a href="csv-ticket-creator-fs-support.html">Support</a></li>
+<li><a href="csv-ticket-creator-fs-privacy.html" aria-current="page">Privacy</a></li>
+<li><a href="terms.html">Terms</a></li>
+<li><a href="index.html">All apps</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main" tabindex="-1">
+<div class="wrap">
+<div class="prose">
+<h1>CSV Ticket Creator for Freshservice privacy policy</h1>
+<p class="meta">Last updated: December 9, 2026</p>
+<p>This policy explains what data the CSV Ticket Creator for Freshservice app ("the app") processes and how. The app is published on the Freshworks Marketplace.</p>
+<h2>Summary</h2>
+<ul>
+<li>The app runs entirely on the Freshworks platform. We do not operate any servers that receive your data.</li>
+<li>We do not sell, share or transfer your data to any third party.</li>
+<li>The app keeps the ticket data from your file inside your own Freshworks installation so a job can run in the background, resume and be undone.</li>
+</ul>
+<h2>Data the app processes</h2>
+<ol>
+<li><strong>Installation settings.</strong> Your Freshservice domain (yourcompany.freshservice.com), stored by Freshworks as an installation parameter.</li>
+<li><strong>Freshservice API key.</strong> The API key of an admin agent, stored by Freshworks as a secure (encrypted) installation parameter. It is used only to call the Freshservice API of your own account, and it is never shown in the app or written to logs.</li>
+<li><strong>Your own API key at sign-in.</strong> Each admin confirms once per session with their own Freshservice API key. The app sends it only to your Freshservice domain to ask who owns it and which roles they have, then discards it. The key is never stored, logged or shown again.</li>
+<li><strong>Sign-in sessions.</strong> In the Freshworks app key-value store attached to your installation: a random session token with the agent's id, name and email, removed after 30 minutes.</li>
+<li><strong>The CSV you upload or paste.</strong> The file is read in your browser and sent to the app's serverless functions inside Freshworks to be checked. The app does not keep the file itself. When you start a job it keeps, per row, the CSV row number and the ticket it will create from that row: requester email, name or phone, subject, description, CC addresses, tags, department, due date, private note, the ticket field values in your file and any External ref.</li>
+<li><strong>Data read from your service desk.</strong> To check rows, the app reads your ticket form fields, groups, agents and departments, and looks up requesters by email or phone, through the Freshservice API. For undo it reads the conversations of the tickets the job created, only to check whether anyone replied. This happens inside the Freshworks serverless environment and is not stored.</li>
+<li><strong>Jobs and results log.</strong> In the same store, the app keeps one log entry per row: the CSV row number, the result, the ID of the ticket it created and any error message from Freshservice. The 9 most recent jobs are listed; storage of older jobs, including their rows, is reused and overwritten by new jobs.</li>
+</ol>
+<h2>What the app changes</h2>
+<p>The app creates tickets only after an admin starts a job from its preview. It adds a private note to a new ticket when your file has a Private note column. Undo deletes the tickets a job created, and only tickets nobody has replied to or added a note to since. The app does not send email and does not change existing tickets.</p>
+<h2>Third parties and external resources</h2>
+<p>The app does not send data to any third party and makes no requests outside your Freshservice account. Background batches run on the Freshworks scheduling service. Apart from the Freshworks app client script that every Freshworks app loads, the interface uses the Freshworks Crayons components bundled inside the app package, and no external scripts, fonts, analytics, cookies or trackers.</p>
+<h2>Retention and deletion</h2>
+<p>Jobs, their rows and logs stay in your installation until they are overwritten by newer jobs or the app is uninstalled. Sign-in sessions are removed after 30 minutes. When the app is uninstalled, Freshworks removes the installation parameters and the app's stored data according to the Freshworks platform policies. Download any results CSV you need before uninstalling. Tickets the app created stay in your service desk like any other ticket.</p>
+<h2>Security</h2>
+<p>All communication with the Freshservice API uses HTTPS and is performed by the Freshworks platform. The app sends requests only to the freshservice.com domain you entered, after checking it. Every request to the app's server functions needs a verified admin session. Text in results CSV files that a spreadsheet could read as a formula is prefixed with a single quote.</p>
+<h2>Your rights</h2>
+<p>Because the app does not keep personal data outside your Freshworks account, requests about personal data in your service desk should be handled in Freshservice. For questions about this policy, contact us at the email below.</p>
+<h2>Contact</h2>
+<p><a href="mailto:joesimo@mail.grokbot.com">joesimo@mail.grokbot.com</a></p>
+<h2>Changes</h2>
+<p>We will update this page if the app's data handling changes. The date at the top shows the latest revision.</p>
+</div>
+</div>
+</main>
+<footer class="site">
+<div class="wrap">
+<nav aria-label="Footer">
+<ul>
+<li><a href="retention-guard.html">Retention Guard</a></li>
+<li><a href="bulk-update-pro.html">Bulk Update Pro</a></li>
+<li><a href="send-later.html">Send Later</a></li>
+<li><a href="recurring-tickets.html">Recurring Tickets</a></li>
+<li><a href="ticket-checklists.html">Ticket Checklists</a></li>
+<li><a href="privacy-requests.html">Privacy Requests</a></li>
+<li><a href="bulk-update-pro-fs.html">Bulk Update Pro for Freshservice</a></li>
+<li><a href="ticket-approvals.html">Ticket Approvals</a></li>
+<li><a href="app-reviews.html">App Reviews</a></li>
+<li><a href="business-reviews.html">Business Reviews</a></li>
+<li><a href="ticket-snooze.html">Ticket Snooze</a></li>
+<li><a href="csv-ticket-updater.html">CSV Ticket Updater</a></li>
+<li><a href="csv-ticket-creator.html">CSV Ticket Creator</a></li>
+<li><a href="ticket-history-export.html">Ticket History Export</a></li>
+<li><a href="retention-guard-support.html">Retention Guard support</a></li>
+<li><a href="bulk-update-pro-support.html">Bulk Update Pro support</a></li>
+<li><a href="send-later-support.html">Send Later support</a></li>
+<li><a href="recurring-tickets-support.html">Recurring Tickets support</a></li>
+<li><a href="ticket-checklists-support.html">Ticket Checklists support</a></li>
+<li><a href="privacy-requests-support.html">Privacy Requests support</a></li>
+<li><a href="bulk-update-pro-fs-support.html">Bulk Update Pro for Freshservice support</a></li>
+<li><a href="ticket-approvals-support.html">Ticket Approvals support</a></li>
+<li><a href="app-reviews-support.html">App Reviews support</a></li>
+<li><a href="business-reviews-support.html">Business Reviews support</a></li>
+<li><a href="ticket-snooze-support.html">Ticket Snooze support</a></li>
+<li><a href="csv-ticket-updater-support.html">CSV Ticket Updater support</a></li>
+<li><a href="csv-ticket-creator-support.html">CSV Ticket Creator support</a></li>
+<li><a href="ticket-history-export-support.html">Ticket History Export support</a></li>
+<li><a href="kb-review-reminders-support.html">KB Review Reminders support</a></li>
+<li><a href="load-balanced-assign-fs-support.html">Load Balanced Assign for Freshservice support</a></li>
+<li><a href="ticket-history-export-fs-support.html">Ticket History Export for Freshservice support</a></li>
+<li><a href="ticket-qa-scorecards-fs-support.html">Ticket QA Scorecards for Freshservice support</a></li>
+<li><a href="csv-ticket-creator-fs-support.html">CSV Ticket Creator for Freshservice support</a></li>
+<li><a href="retention-guard-privacy.html">Retention Guard privacy</a></li>
+<li><a href="bulk-update-pro-privacy.html">Bulk Update Pro privacy</a></li>
+<li><a href="send-later-privacy.html">Send Later privacy</a></li>
+<li><a href="recurring-tickets-privacy.html">Recurring Tickets privacy</a></li>
+<li><a href="ticket-checklists-privacy.html">Ticket Checklists privacy</a></li>
+<li><a href="privacy-requests-privacy.html">Privacy Requests privacy</a></li>
+<li><a href="bulk-update-pro-fs-privacy.html">Bulk Update Pro for Freshservice privacy</a></li>
+<li><a href="ticket-approvals-privacy.html">Ticket Approvals privacy</a></li>
+<li><a href="app-reviews-privacy.html">App Reviews privacy</a></li>
+<li><a href="business-reviews-privacy.html">Business Reviews privacy</a></li>
+<li><a href="ticket-snooze-privacy.html">Ticket Snooze privacy</a></li>
+<li><a href="csv-ticket-updater-privacy.html">CSV Ticket Updater privacy</a></li>
+<li><a href="csv-ticket-creator-privacy.html">CSV Ticket Creator privacy</a></li>
+<li><a href="ticket-history-export-privacy.html">Ticket History Export privacy</a></li>
+<li><a href="kb-review-reminders-privacy.html">KB Review Reminders privacy</a></li>
+<li><a href="load-balanced-assign-fs-privacy.html">Load Balanced Assign for Freshservice privacy</a></li>
+<li><a href="ticket-history-export-fs-privacy.html">Ticket History Export for Freshservice privacy</a></li>
+<li><a href="ticket-qa-scorecards-fs-privacy.html">Ticket QA Scorecards for Freshservice privacy</a></li>
+<li><a href="csv-ticket-creator-fs-privacy.html" aria-current="page">CSV Ticket Creator for Freshservice privacy</a></li>
+<li><a href="terms.html">Terms of Service</a></li>
+</ul>
+</nav>
+<p>Contact: <a href="mailto:joesimo@mail.grokbot.com">joesimo@mail.grokbot.com</a></p>
+<p>CSV Ticket Creator for Freshservice is an independent app for Freshservice by Sim0 LLC. Freshdesk, Freshservice and Freshworks are trademarks of Freshworks Inc. This site is not operated by Freshworks.</p>
+</div>
+</footer>
+</body>
+</html>

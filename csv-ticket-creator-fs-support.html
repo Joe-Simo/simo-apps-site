@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support: CSV Ticket Creator for Freshservice</title>
+<meta name="description" content="Get help with CSV Ticket Creator for Freshservice: contact and frequently asked questions.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="assets/csv-ticket-creator-fs.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site">
+<div class="wrap">
+<a class="brand" href="csv-ticket-creator-fs-support.html"><img src="assets/csv-ticket-creator-fs.svg" alt="" width="32" height="32">CSV Ticket Creator for Freshservice</a>
+<nav aria-label="Main">
+<ul>
+<li><a href="csv-ticket-creator-fs-support.html" aria-current="page">Support</a></li>
+<li><a href="csv-ticket-creator-fs-privacy.html">Privacy</a></li>
+<li><a href="terms.html">Terms</a></li>
+<li><a href="index.html">All apps</a></li>
+</ul>
+</nav>
+</div>
+</header>
+<main id="main" tabindex="-1">
+<div class="wrap">
+<h1>CSV Ticket Creator for Freshservice support</h1>
+<h2>Contact</h2>
+<p>Email: <a href="mailto:joesimo@mail.grokbot.com">joesimo@mail.grokbot.com</a></p>
+<p>Support is by email only. We aim to reply within 2 business days. Please include your Freshservice domain, the job tag (for example csv-import-20261209-1), the CSV row number and a screenshot of the message you see. Never send your API key, and do not send the whole CSV unless we ask for it.</p>
+<h2 id="faq">Frequently asked questions</h2>
+<details>
+<summary>Who can use the app?</summary>
+<p>Only Freshservice admins. Each admin confirms once per session with their own Freshservice API key (Profile settings, Your API key). The app asks Freshservice who owns the key and checks for the Account Administrator or Administrator role. The key is used for that check only and is not stored, and the session ends after 30 minutes. These checks run on the app's server side, not only in the screen.</p>
+</details>
+<details>
+<summary>What should my CSV look like?</summary>
+<p>The first row is the header. Each row needs a Subject and a requester: a Requester email column, or a Requester phone column together with a Requester name column. Optional columns: Description, Tags, CC, Department (Company also works), Due by, Private note, External ref, Status, Priority, Type, Group, Agent (name or email) and custom fields named by their label, for example a custom dropdown. Upper and lower case do not matter. Select Download sample CSV in the app for a template.</p>
+</details>
+<details>
+<summary>Some rows are listed under "Rows with problems".</summary>
+<p>Each problem shows the CSV row number and the reason, for example an empty subject, an invalid email, a department name that does not exist, a dropdown value that is not one of the choices or a required field left empty. Fix those rows and preview again, or tick the option to skip them and create only the rows without problems. Unknown or ambiguous columns are reported once, never guessed.</p>
+</details>
+<details>
+<summary>What happens to empty cells?</summary>
+<p>An empty cell uses the value from the defaults panel. Without a default, Status is Open and Priority is Low, and other fields stay empty.</p>
+</details>
+<details>
+<summary>How large can a file be?</summary>
+<p>Up to 5,000 rows and 2 MB per file. Split larger files into several jobs. One job runs at a time.</p>
+</details>
+<details>
+<summary>How fast does a job run?</summary>
+<p>Up to 12 tickets every 30 seconds while the app page is open, and up to 12 every 5 minutes when it is closed. Rows with a private note take two requests, so those jobs run slower. This keeps well under the Freshservice API rate limits so your other apps and integrations keep working. You can pause, resume or cancel a job, or schedule its start up to 30 days ahead.</p>
+</details>
+<details>
+<summary>A row says "unknown".</summary>
+<p>The connection to Freshservice was cut while that ticket was being created, so the app cannot tell whether Freshservice created it. To avoid a duplicate ticket the app does not send that row again. Filter your tickets by the job tag (for example csv-import-20261209-1) to check, and add the row to a new file only if the ticket is missing.</p>
+</details>
+<details>
+<summary>Can I upload the same file again?</summary>
+<p>Yes. Add an External ref column with a unique value per row. When you upload the file again, rows the app already created from the same External ref are skipped.</p>
+</details>
+<details>
+<summary>Do my workflows run on the new tickets?</summary>
+<p>Yes. Freshservice treats the new tickets like any other ticket created through its API, so your Workflow Automator rules, business rules and notifications to agents and requesters can run on them. Review your workflows before a large import.</p>
+</details>
+<details>
+<summary>Can I import my old ticket dates or attachments?</summary>
+<p>No. Freshservice gives every new ticket the date it was created. Put the original date in a custom field or the description if you need it. This version does not import attachments.</p>
+</details>
+<details>
+<summary>Which workspace are tickets created in?</summary>
+<p>This version creates tickets in your primary workspace.</p>
+</details>
+<details>
+<summary>What does Undo do?</summary>
+<p>Undo deletes the tickets a job created. A ticket that has a reply or note from someone since the import is kept and listed as kept. Tickets that are already deleted are listed as not found.</p>
+</details>
+<details>
+<summary>Does the app send email?</summary>
+<p>No. The app does not send email itself. It creates tickets only and does not change existing tickets. Any notification email comes from your own Freshservice settings.</p>
+</details>
+<details>
+<summary>Why does the results CSV put a ' in front of some cells?</summary>
+<p>Cells that start with =, +, - or @ get a leading ' so a spreadsheet program does not run them as formulas.</p>
+</details>
+</div>
+</main>
+<footer class="site">
+<div class="wrap">
+<nav aria-label="Footer">
+<ul>
+<li><a href="retention-guard.html">Retention Guard</a></li>
+<li><a href="bulk-update-pro.html">Bulk Update Pro</a></li>
+<li><a href="send-later.html">Send Later</a></li>
+<li><a href="recurring-tickets.html">Recurring Tickets</a></li>
+<li><a href="ticket-checklists.html">Ticket Checklists</a></li>
+<li><a href="privacy-requests.html">Privacy Requests</a></li>
+<li><a href="bulk-update-pro-fs.html">Bulk Update Pro for Freshservice</a></li>
+<li><a href="ticket-approvals.html">Ticket Approvals</a></li>
+<li><a href="app-reviews.html">App Reviews</a></li>
+<li><a href="business-reviews.html">Business Reviews</a></li>
+<li><a href="ticket-snooze.html">Ticket Snooze</a></li>
+<li><a href="csv-ticket-updater.html">CSV Ticket Updater</a></li>
+<li><a href="csv-ticket-creator.html">CSV Ticket Creator</a></li>
+<li><a href="ticket-history-export.html">Ticket History Export</a></li>
+<li><a href="retention-guard-support.html">Retention Guard support</a></li>
+<li><a href="bulk-update-pro-support.html">Bulk Update Pro support</a></li>
+<li><a href="send-later-support.html">Send Later support</a></li>
+<li><a href="recurring-tickets-support.html">Recurring Tickets support</a></li>
+<li><a href="ticket-checklists-support.html">Ticket Checklists support</a></li>
+<li><a href="privacy-requests-support.html">Privacy Requests support</a></li>
+<li><a href="bulk-update-pro-fs-support.html">Bulk Update Pro for Freshservice support</a></li>
+<li><a href="ticket-approvals-support.html">Ticket Approvals support</a></li>
+<li><a href="app-reviews-support.html">App Reviews support</a></li>
+<li><a href="business-reviews-support.html">Business Reviews support</a></li>
+<li><a href="ticket-snooze-support.html">Ticket Snooze support</a></li>
+<li><a href="csv-ticket-updater-support.html">CSV Ticket Updater support</a></li>
+<li><a href="csv-ticket-creator-support.html">CSV Ticket Creator support</a></li>
+<li><a href="ticket-history-export-support.html">Ticket History Export support</a></li>
+<li><a href="kb-review-reminders-support.html">KB Review Reminders support</a></li>
+<li><a href="load-balanced-assign-fs-support.html">Load Balanced Assign for Freshservice support</a></li>
+<li><a href="ticket-history-export-fs-support.html">Ticket History Export for Freshservice support</a></li>
+<li><a href="ticket-qa-scorecards-fs-support.html">Ticket QA Scorecards for Freshservice support</a></li>
+<li><a href="csv-ticket-creator-fs-support.html" aria-current="page">CSV Ticket Creator for Freshservice support</a></li>
+<li><a href="retention-guard-privacy.html">Retention Guard privacy</a></li>
+<li><a href="bulk-update-pro-privacy.html">Bulk Update Pro privacy</a></li>
+<li><a href="send-later-privacy.html">Send Later privacy</a></li>
+<li><a href="recurring-tickets-privacy.html">Recurring Tickets privacy</a></li>
+<li><a href="ticket-checklists-privacy.html">Ticket Checklists privacy</a></li>
+<li><a href="privacy-requests-privacy.html">Privacy Requests privacy</a></li>
+<li><a href="bulk-update-pro-fs-privacy.html">Bulk Update Pro for Freshservice privacy</a></li>
+<li><a href="ticket-approvals-privacy.html">Ticket Approvals privacy</a></li>
+<li><a href="app-reviews-privacy.html">App Reviews privacy</a></li>
+<li><a href="business-reviews-privacy.html">Business Reviews privacy</a></li>
+<li><a href="ticket-snooze-privacy.html">Ticket Snooze privacy</a></li>
+<li><a href="csv-ticket-updater-privacy.html">CSV Ticket Updater privacy</a></li>
+<li><a href="csv-ticket-creator-privacy.html">CSV Ticket Creator privacy</a></li>
+<li><a href="ticket-history-export-privacy.html">Ticket History Export privacy</a></li>
+<li><a href="kb-review-reminders-privacy.html">KB Review Reminders privacy</a></li>
+<li><a href="load-balanced-assign-fs-privacy.html">Load Balanced Assign for Freshservice privacy</a></li>
+<li><a href="ticket-history-export-fs-privacy.html">Ticket History Export for Freshservice privacy</a></li>
+<li><a href="ticket-qa-scorecards-fs-privacy.html">Ticket QA Scorecards for Freshservice privacy</a></li>
+<li><a href="csv-ticket-creator-fs-privacy.html">CSV Ticket Creator for Freshservice privacy</a></li>
+<li><a href="terms.html">Terms of Service</a></li>
+</ul>
+</nav>
+<p>Contact: <a href="mailto:joesimo@mail.grokbot.com">joesimo@mail.grokbot.com</a></p>
+<p>CSV Ticket Creator for Freshservice is an independent app for Freshservice by Sim0 LLC. Freshdesk, Freshservice and Freshworks are trademarks of Freshworks Inc. This site is not operated by Freshworks.</p>
+</div>
+</footer>
+</body>
+</html>
