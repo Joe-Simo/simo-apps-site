@@ -54,7 +54,7 @@
 </details>
 <details>
 <summary>How fast does a job run?</summary>
-<p>Up to 12 tickets every 30 seconds while the app page is open, and up to 12 every 5 minutes when it is closed. Rows with a private note take two requests, so those jobs run slower. This keeps well under the Freshservice API rate limits so your other apps and integrations keep working. You can pause, resume or cancel a job, or schedule its start up to 30 days ahead.</p>
+<p>Up to 12 tickets every 30 seconds while the app page is open, and up to 12 every 5 minutes when it is closed. Rows with a private note take two requests, so those jobs run slower. The small, paced batches leave room for your other apps and integrations, and the app backs off when Freshservice asks it to slow down. You can pause, resume or cancel a job, or schedule its start up to 30 days ahead.</p>
 </details>
 <details>
 <summary>A row says "unknown".</summary>
@@ -62,7 +62,7 @@
 </details>
 <details>
 <summary>Can I upload the same file again?</summary>
-<p>Yes. Add an External ref column with a unique value per row. When you upload the file again, rows the app already created from the same External ref are skipped.</p>
+<p>Yes, but the app does not compare a new file with earlier jobs, so uploading the same rows again creates new tickets. To check first, filter your tickets by the job tag of the earlier job. Within one job, the app never creates the same row twice, even after a pause or a resume, and an optional External ref column flags repeated refs in the file before anything is created.</p>
 </details>
 <details>
 <summary>Do my workflows run on the new tickets?</summary>
